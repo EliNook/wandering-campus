@@ -1,5 +1,12 @@
 # 部署指南
 
+## 获取源码
+
+```bash
+git clone https://github.com/EliNook/wandering-campus.git
+cd wandering-campus
+```
+
 ## 本地开发
 
 ### 环境要求

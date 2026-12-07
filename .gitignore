@@ -1,0 +1,34 @@
+# === 前后端通用 ===
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
+
+# === 前端 Next.js ===
+wandering-campus-frontend/.next/
+wandering-campus-frontend/node_modules/
+wandering-campus-frontend/next-env.d.ts
+wandering-campus-frontend/tsconfig.tsbuildinfo
+wandering-campus-frontend/out/
+wandering-campus-frontend/public/*.jpg
+wandering-campus-frontend/public/*.png
+
+# === 后端 Spring Boot / Maven ===
+wandering-campus-backend/target/
+wandering-campus-backend/.idea/
+wandering-campus-backend/*.iml
+wandering-campus-backend/startup.log
+
+# === 环境变量 ===
+wandering-campus-backend/.env
+wandering-campus-frontend/.env
+wandering-campus-frontend/.env.local
+
+# === IDE ===
+.vscode/
+.idea/
+*.iml
+
+# === 依赖 ===
+node_modules/
